@@ -1,4 +1,4 @@
-# IG Compass
+# IG Decoder
 
 Find the FHIR Implementation Guides that apply to your product — and understand what they mean for your decisions.
 
@@ -67,7 +67,7 @@ Run once per IG. Re-run when a new version is published.
 
 1. Push to GitHub
 2. Go to [share.streamlit.io](https://share.streamlit.io)
-3. Connect repo `nixie04/ig-compass`, main file `app.py`
+3. Connect repo `nikiravi04/ig-decoder`, main file `app.py`
 4. Add `ANTHROPIC_API_KEY` in Secrets
 
 ---
